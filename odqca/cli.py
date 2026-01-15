@@ -21,7 +21,7 @@ def main():
         raise SystemExit(2)
     df2 = coerce_types(df, mapping)
     c_details, c_summary = completeness_run(df2, mapping)
-    t_details = type_format_run(df2, mapping)
+    t_details = type_format_run(df, mapping)
     r_details = range_logical_run(df2, mapping)
     s_details = consistency_run(df2, mapping)
     o_details = outliers_run(df2, mapping, method=args.outlier_method)
@@ -32,7 +32,7 @@ def main():
         for rid in df2[rid_col].dropna().unique():
             record_scores[rid] = compute_record_score(details, rid)
     summary = aggregate_metrics(details)
-    summary["record_scores"] = record_scores
+    summary["record_scores"] = {str(k): int(v) for k, v in record_scores.items()}
     summary["missing_pct"] = dict(zip(list(c_summary["column"]), list(c_summary["missing_pct"])))
     paths = write_outputs(details, summary, args.out)
     print("Issues CSV:", paths["issues_csv"])
@@ -40,4 +40,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

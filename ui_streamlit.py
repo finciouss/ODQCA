@@ -21,7 +21,7 @@ if uploaded:
     else:
         df2 = coerce_types(df, mapping)
         c_details, c_summary = completeness_run(df2, mapping)
-        t_details = type_format_run(df2, mapping)
+        t_details = type_format_run(df, mapping)
         r_details = range_logical_run(df2, mapping)
         s_details = consistency_run(df2, mapping)
         o_details = outliers_run(df2, mapping, method=method)
@@ -38,4 +38,3 @@ if uploaded:
         st.json(summary)
         st.subheader("Flagged Records")
         st.dataframe(details)
-

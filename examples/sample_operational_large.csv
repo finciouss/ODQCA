@@ -1,0 +1,74 @@
+record_id,timestamp,category,quantity,unit_value,total_value,status
+200,2024-01-10T08:00:00Z,Water,10,2.0,20.0,ok
+201,2024-01-10T09:00:00Z,Power,12,1.5,18.0,open
+202,2024-01-10T10:00:00Z,Transport,8,3.0,24.0,closed
+203,2024-01-10T11:00:00Z,Water,5,2.5,12.5,ok
+204,2024-01-10T12:00:00Z,Power,9,1.8,16.2,open
+205,2024-01-10T13:00:00Z,Transport,7,2.2,15.4,ok
+206,2024-01-10T14:00:00Z,Water,11,2.0,22.0,ok
+207,2024-01-10T15:00:00Z,Power,6,3.0,18.0,closed
+208,2024-01-10T16:00:00Z,Transport,10,2.1,21.0,open
+209,2024-01-10T17:00:00Z,Water,4,2.0,8.0,ok
+210,2024-01-11T08:00:00Z,Power,15,1.5,22.5,open
+211,2024-01-11T09:00:00Z,Transport,9,2.0,18.0,closed
+212,2024-01-11T10:00:00Z,Water,13,2.0,26.0,ok
+213,2024-01-11T11:00:00Z,Power,7,2.5,17.5,open
+214,2024-01-11T12:00:00Z,Transport,6,1.8,10.8,ok
+215,2024-01-11T13:00:00Z,Water,14,1.9,26.6,closed
+216,2024-01-11T14:00:00Z,Power,8,3.0,24.0,open
+217,2024-01-11T15:00:00Z,Transport,5,2.0,10.0,ok
+218,2024-01-11T16:00:00Z,Water,9,2.2,19.8,ok
+219,2024-01-11T17:00:00Z,Power,11,1.7,18.7,open
+220,2024-01-12T08:00:00Z,Water,10,2.0,20.0,ok
+221,2024-01-12T09:00:00Z,Power,8,1.5,12.0,closed
+222,2024-01-12T10:00:00Z,Transport,12,2.5,30.0,open
+223,2024-01-12T11:00:00Z,Water,5,2.0,10.0,ok
+224,2024-01-12T12:00:00Z,Power,9,2.2,19.8,open
+225,2024-01-12T13:00:00Z,Transport,7,3.0,21.0,ok
+226,2024-01-12T14:00:00Z,Water,6,2.5,15.0,closed
+227,2024-01-12T15:00:00Z,Power,10,2.0,20.0,open
+228,2024-01-12T16:00:00Z,Transport,11,1.8,19.8,ok
+229,2024-01-12T17:00:00Z,Water,8,2.0,16.0,ok
+# Missing critical fields: quantity missing
+230,2024-01-13T08:00:00Z,Power,,2.0,5.0,open
+# Non-numeric in numeric fields
+231,2024-01-13T09:00:00Z,Transport,ten,2.0,20.0,ok
+232,2024-01-13T10:00:00Z,Water,5,three,15.0,open
+233,2024-01-13T11:00:00Z,Power,6,2.0,twenty,closed
+# Negative values
+234,2024-01-13T12:00:00Z,Transport,-4,2.0,-8.0,issue
+235,2024-01-13T13:00:00Z,Water,5,-1.0,-5.0,issue
+# Zero quantity with non-zero total
+236,2024-01-13T14:00:00Z,Power,0,2.0,7.0,open
+# unit_value × quantity mismatch
+237,2024-01-13T15:00:00Z,Transport,9,2.0,15.0,ok
+# Future timestamp
+238,2035-01-01T08:00:00Z,Water,3,2.0,6.0,planned
+# Conflicting category for same record_id
+220,2024-01-14T09:00:00Z,Power,10,2.0,20.0,ok
+# Conflicting status for same record_id
+221,2024-01-14T10:00:00Z,Power,8,1.5,12.0,open
+# Repeated records with inconsistent values
+222,2024-01-14T11:00:00Z,Transport,12,2.5,31.0,open
+# Missing datetime
+239,,Water,7,2.0,14.0,ok
+# Invalid datetime format
+240,01-14-2024,Power,6,2.0,12.0,open
+# Statistical outlier
+241,2024-01-14T12:00:00Z,Transport,100000,1.0,100000.0,ok
+# Valid normal records continued
+242,2024-01-14T13:00:00Z,Water,9,2.0,18.0,ok
+243,2024-01-14T14:00:00Z,Power,7,1.5,10.5,closed
+244,2024-01-14T15:00:00Z,Transport,11,2.0,22.0,open
+245,2024-01-14T16:00:00Z,Water,5,2.5,12.5,ok
+246,2024-01-14T17:00:00Z,Power,6,3.0,18.0,open
+247,2024-01-15T08:00:00Z,Transport,10,2.1,21.0,closed
+248,2024-01-15T09:00:00Z,Water,4,2.0,8.0,ok
+249,2024-01-15T10:00:00Z,Power,15,1.5,22.5,open
+250,2024-01-15T11:00:00Z,Transport,9,2.0,18.0,closed
+251,2024-01-15T12:00:00Z,Water,13,2.0,26.0,ok
+252,2024-01-15T13:00:00Z,Power,7,2.5,17.5,open
+253,2024-01-15T14:00:00Z,Transport,6,1.8,10.8,ok
+254,2024-01-15T15:00:00Z,Water,14,1.9,26.6,closed
+255,2024-01-15T16:00:00Z,Power,8,3.0,24.0,open
+256,2024-01-15T17:00:00Z,Transport,5,2.0,10.0,ok

@@ -1,0 +1,105 @@
+record_id,issue_type,severity,explanation,affected_fields,completeness_score,category
+200,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+201,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+202,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+203,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+204,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+205,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+206,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+207,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+208,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+209,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+210,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+211,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+212,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+213,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+214,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+215,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+216,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+217,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+218,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+219,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+220,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+221,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+222,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+223,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+224,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+225,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+226,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+227,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+228,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+229,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Missing critical fields: quantity missing,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+230,completeness_missing_critical,HIGH,Missing critical fields,['quantity'],80.0,COMPLETENESS
+# Non-numeric in numeric fields,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+231,completeness_missing_critical,HIGH,Missing critical fields,['quantity'],80.0,COMPLETENESS
+232,completeness_missing_critical,HIGH,Missing critical fields,['unit_value'],80.0,COMPLETENESS
+233,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Negative values,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+234,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+235,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Zero quantity with non-zero total,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+236,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# unit_value × quantity mismatch,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+237,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Future timestamp,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+238,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Conflicting category for same record_id,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+220,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Conflicting status for same record_id,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+221,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Repeated records with inconsistent values,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+222,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Missing datetime,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+239,completeness_missing_critical,HIGH,Missing critical fields,['timestamp'],80.0,COMPLETENESS
+# Invalid datetime format,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+240,completeness_missing_critical,HIGH,Missing critical fields,['timestamp'],80.0,COMPLETENESS
+# Statistical outlier,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+241,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Valid normal records continued,completeness_missing_critical,HIGH,Missing critical fields,"['timestamp', 'category', 'quantity', 'unit_value']",20.0,COMPLETENESS
+242,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+243,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+244,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+245,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+246,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+247,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+248,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+249,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+250,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+251,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+252,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+253,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+254,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+255,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+256,completeness_score,LOW,Completeness score,[],100.0,COMPLETENESS
+# Missing critical fields: quantity missing,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Non-numeric in numeric fields,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+231,type_non_numeric,MEDIUM,Non-numeric value in numeric field,['quantity'],,TYPE_FORMAT
+232,type_non_numeric,MEDIUM,Non-numeric value in numeric field,['unit_value'],,TYPE_FORMAT
+233,type_non_numeric,MEDIUM,Non-numeric value in numeric field,['total_value'],,TYPE_FORMAT
+# Negative values,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Zero quantity with non-zero total,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# unit_value × quantity mismatch,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Future timestamp,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Conflicting category for same record_id,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Conflicting status for same record_id,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Repeated records with inconsistent values,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Missing datetime,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+239,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Invalid datetime format,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Statistical outlier,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+# Valid normal records continued,type_datetime_missing,HIGH,Missing datetime,['timestamp'],,TYPE_FORMAT
+234,range_negative_quantity,HIGH,Negative quantity,['quantity'],,RANGE_LOGICAL
+234,range_negative_total_value,HIGH,Negative total_value,['total_value'],,RANGE_LOGICAL
+235,range_negative_unit_value,HIGH,Negative unit_value,['unit_value'],,RANGE_LOGICAL
+235,range_negative_total_value,HIGH,Negative total_value,['total_value'],,RANGE_LOGICAL
+236,logic_zero_quantity_nonzero_total,MEDIUM,Zero quantity with non-zero total,"['quantity', 'total_value']",,RANGE_LOGICAL
+236,logic_mismatch_unit_times_quantity_total,MEDIUM,unit_value × quantity ≠ total_value,"['quantity', 'unit_value', 'total_value']",,RANGE_LOGICAL
+237,logic_mismatch_unit_times_quantity_total,MEDIUM,unit_value × quantity ≠ total_value,"['quantity', 'unit_value', 'total_value']",,RANGE_LOGICAL
+238,logic_future_timestamp,LOW,Timestamp in the future,['timestamp'],,RANGE_LOGICAL
+222,logic_mismatch_unit_times_quantity_total,MEDIUM,unit_value × quantity ≠ total_value,"['quantity', 'unit_value', 'total_value']",,RANGE_LOGICAL
+220,consistency_conflicting_category,MEDIUM,Conflicting category for same record_id,['category'],,CONSISTENCY
+221,consistency_conflicting_status,LOW,Conflicting status for same record_id,['status'],,CONSISTENCY
+241,outlier_zscore,MEDIUM,Statistical outlier (Z-score),['quantity'],,OUTLIERS
+235,outlier_zscore,MEDIUM,Statistical outlier (Z-score),['unit_value'],,OUTLIERS
+241,outlier_zscore,MEDIUM,Statistical outlier (Z-score),['total_value'],,OUTLIERS
